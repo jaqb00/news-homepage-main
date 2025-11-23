@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | News homepage</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <span id="open" class="open" onclick="openNav()">
+    <img src="assets/images/icon-menu.svg">
+  </span>
+
+  <div class="nav" id="nav">
+    <a class="close" id="close" onclick="closeNav()">
+      <img src="assets/images/icon-menu-close.svg" alt="close-menu">
+    </a>
+    <a href="#">Home</a>
+    <a href="#">New</a>
+    <a href="#">Popular</a>
+    <a href="#">Trending</a>
+    <a href="#">Categories</a>
+  </div>
+
+  <header>
+    <img src="assets/images/logo.svg" alt="logo">
+    <div class="kategorie">
+      <a href="#" class="hideOnMobile">Home</a>
+      <a href="#" class="hideOnMobile">New</a>
+      <a href="#" class="hideOnMobile">Popular</a>
+      <a href="#" class="hideOnMobile">Trending</a>
+      <a href="#" class="hideOnMobile">Categories</a>
+    </div>
+  </header>
+  
+  
+  <div class="glowna">
+    <main>   
+      <div class="main-photo">
+        <img src="assets/images/image-web-3-desktop.jpg" alt="kształty">
+      </div>
+      <img src="assets/images/image-web-3-mobile.jpg" alt="ksztalty" class="mobile">
+      <div class="artykul">
+        <article>The Bright <br> Future of <br> Web 3.0?</article>
+
+        <div class="prawyArtykul">
+          <p>We dive into the next evolution of the web that <br> claims to put the power of the platforms back <br> into the hands of the people. 
+          But is it really <br> fulfilling its promise?</p>
+
+          <button>Read more</button>
+        </div>
+      </div>
+    </main>
+
+    <nav>
+      <section>New</section> 
+
+      <article>Hydrogen VS Electric Cars</article>
+      <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      <hr>
+      <article>The Downsides of AI Artistry</article>
+      <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      <hr>
+      <article>Is VC Funding Drying Up?</article>
+      <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+    </nav>
+  </div>
+
+  <footer>
+    <img src="assets/images/image-retro-pcs.jpg" alt="retro">
+    <div class="retro">
+      <section>01</section>
+      <a href="https://www.yankodesign.com/2025/08/29/revive-old-mini-pcs-as-retro-inspired-diy-gaming-consoles/" target="_blank">Reviving Retro PCs</a>
+      <p>What happens when old PCs are given modern upgrades?</p>
+    </div>
+    <img src="assets/images/image-top-laptops.jpg" alt="laptop">
+     <div class="laptop">
+      <section>02</section>
+      <a href="https://www.wybieramlaptopa.pl/ranking-najlepszych-laptopow" target="_blank">Top 10 Laptops of 2022</a>
+      <p>Our best picks for various needs and budgets.</p>
+    </div>
+      
+    <img src="assets/images/image-gaming-growth.jpg" alt="gaming">
+    <div class="gaming">
+      <section>03</section>
+      <a href="https://www.bcg.com/press/12december2024-future-of-global-gaming-industry" target="_blank">The Growth of Gaming</a>
+      <p>How the pandemic has sparked fresh opportunities.</p>
+    </div>
+  </footer>
+
+  <script>
+
+    function openNav(){
+      document.getElementById("nav").style.width = "100%";
+      document.getElementById("open").style.display = "none";
+    }
+
+    function closeNav(){
+      document.getElementById("nav").style.width = "0";
+      document.getElementById("open").style.display = "block";
+    }
+
+  </script>
+  
+</body>
+</html>

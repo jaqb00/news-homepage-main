@@ -1,0 +1,293 @@
+body{
+    font-family: Inter;
+    background-color: hsl(36, 100%, 99%);
+    width: 100%;
+}
+
+header{
+    display: flex;
+    margin-right: 23%;
+    margin-left: 23%;
+    margin-bottom: 2%;
+    margin-top: 2%;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+.open{
+    display: none;
+}
+
+.nav{
+    width: 0;
+    overflow-x: hidden;
+    height: 100vh;
+    z-index: 1;
+    position: fixed;
+    background-color: hsla(36, 100%, 99%, 0.9);
+    transition: 0.5s;
+    display: block;
+}
+
+.nav a{
+    float: inline-end;
+    clear: right;
+    color: hsl(240, 100%, 5%);
+    text-decoration: none;
+    display: block;
+    padding: 0 1em 1em 0;
+    transition: 0.3s;
+}
+
+.nav a:not(:first-child):hover{
+    color: hsl(5, 85%, 63%);
+    cursor: pointer;
+}
+
+.glowna{
+    display: flex;
+    margin-right: 23%;
+    margin-left: 23%;
+    gap: 3%;
+}
+
+.kategorie{
+    display: flex;
+    gap: 7.5%;
+    margin-left: 58%;
+    a:hover{
+        color: hsl(5, 85%, 63%);
+        cursor: pointer;
+    }
+    
+    a{
+        color: hsl(236, 13%, 42%);
+        text-decoration: none;
+    }
+}
+
+
+.main-photo > img{
+    max-width: 100%;
+    min-width: 10%;
+    max-height: 100%;
+    min-height: 10%;
+    object-fit: cover;
+}
+
+.mobile{
+    display: none;
+}
+
+p{
+    font-size: 15px;
+}
+
+.artykul {
+    display: flex;
+    gap: 8%;
+    margin-top: 1%;
+
+    article{
+    font-weight: 800;
+    font-size: xxx-large;
+    }
+}
+
+.prawyArtykul{
+    line-height: 150%;
+    p{
+        
+        color: hsl(236, 13%, 42%);
+    }
+
+    button{
+        background-color: hsl(5, 85%, 63%);
+        border: 0;
+        padding: 10px 30px;
+        color: hsl(240, 100%, 5%);
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+    button:hover{
+        color: hsl(36, 100%, 99%);
+        background-color: hsl(240, 100%, 5%);
+        cursor: pointer;
+    }
+}
+
+nav{
+    height: 50%;
+    padding: 2%;
+    background-color: hsl(240, 100%, 5%);
+    width: 70%;
+    
+    section{
+        color: hsl(35, 77%, 62%);
+        font-weight: 800;
+        font-size: x-large;
+    }
+    article{
+        color: hsl(36, 100%, 99%);
+        font-weight: 700;
+        padding-top: 5%;
+    }
+    p{
+        color: hsl(233, 8%, 79%);
+    }
+    hr{
+        margin-top: 15%;
+        background-color: hsl(233, 8%, 79%);
+    }
+
+    article:hover{
+        color: hsl(35, 77%, 62%);
+        cursor: pointer;
+    }
+}
+
+footer{
+    clear: both;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 3%;
+    margin-right: 23%;
+    margin-left: 23%;;
+    margin-bottom: 2%;
+    a{
+        font-weight: 800;
+        margin-left: 3%;
+        text-decoration: none;
+        color: black;
+    }
+    img{
+        max-width: 10%;
+        min-width: 1%;
+        max-height: 15%;
+        min-height: 1,5%;
+        object-fit: cover;
+    }
+
+    a:hover{
+        color: hsl(5, 85%, 63%);
+        cursor: pointer;
+    }
+}  
+
+.retro{
+    section{
+        color: hsl(5, 85%, 63%);
+        font-weight: 700;
+        font-size: x-large;
+        margin-left: 3%;
+    }
+    
+    p{
+        margin-left: 3%;
+        color: hsl(236, 13%, 42%);
+    }
+}
+.laptop{
+    section{
+        color: hsl(5, 85%, 63%);
+        font-weight: 700;
+        font-size: x-large;
+        margin-left: 3%;
+    }
+    
+    p{
+        margin-left: 3%;
+        color: hsl(236, 13%, 42%);
+    }
+}
+.gaming{
+    section{
+        color: hsl(5, 85%, 63%);
+        font-weight: 700;
+        font-size: x-large;
+        margin-left: 3%;
+    }
+    p{
+        margin-left: 3%;
+        color: hsl(236, 13%, 42%);
+    }
+}
+
+@media (max-width: 375px) {
+    .hideOnMobile{
+        display: none;
+    }
+
+    .open{
+        display: block;
+        margin: 0 1em 1em 0;
+        cursor: pointer;
+        float: inline-end;
+    }
+    
+    body{
+        width: 100%;
+        background-color: aqua;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+    }
+    
+
+
+    main{
+        flex-direction: column;
+        align-content: center;
+    }
+
+    .artykul{
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav{
+        width: 130%;
+        align-content: center;
+    }
+
+    .glowna{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-content: center;
+    }
+
+    .main-photo > img{
+        display: none;
+    }
+
+    .mobile{
+        display: flex;
+        max-width: 100%;
+        min-width: 10%;
+        max-height: 100%;
+        min-height: 10%;
+    }
+
+    footer{
+        display: flex;
+        flex-direction: column;
+    }
+
+   
+}
+
+
+
+
+
+
+
+
+
